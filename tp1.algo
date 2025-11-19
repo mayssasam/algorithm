@@ -1,0 +1,27 @@
+ALGORITHM algorithm_name
+VAR
+BEGIN
+char_count = 0
+word_count = 1    
+vowel_count = 0
+
+vowels = "aeiouAEIOU"
+
+WRITE("Enter a sentence ending with a period:")
+sentence = input()
+    if ch == '.':
+        char_count += 1  # count the period
+        break
+
+    char_count += 1
+
+    if ch in vowels:
+        vowel_count += 1
+
+    if ch == ' ':
+        word_count += 1
+
+WRITE("Length of the sentence:", char_count)
+WRITE("Number of words:", word_count)
+WRITE("Number of vowels:", vowel_count)
+END
